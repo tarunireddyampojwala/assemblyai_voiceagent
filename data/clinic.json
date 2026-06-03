@@ -1,0 +1,36 @@
+{
+  "name": "Brooklyn Dental Clinic",
+  "tagline": "Your smile is our priority",
+  "address": "450 Atlantic Avenue, Suite 3B, Brooklyn, NY 11217",
+  "phone": "(718) 555-0143",
+  "email": "hello@brooklyndental.com",
+  "hours": {
+    "monday": "8:00 AM – 6:00 PM",
+    "tuesday": "8:00 AM – 6:00 PM",
+    "wednesday": "8:00 AM – 7:00 PM",
+    "thursday": "8:00 AM – 6:00 PM",
+    "friday": "8:00 AM – 5:00 PM",
+    "saturday": "9:00 AM – 2:00 PM",
+    "sunday": "Closed"
+  },
+  "insurance": [
+    "Aetna", "BlueCross BlueShield", "Cigna", "Delta Dental",
+    "Guardian", "Humana", "MetLife", "Sun Life", "United Concordia",
+    "United Healthcare", "Medicaid (NY)", "Fidelis Care"
+  ],
+  "services": [
+    "Routine cleanings & exams", "Teeth whitening", "Fillings",
+    "Crowns & bridges", "Root canal therapy", "Tooth extractions",
+    "Dental implants", "Invisalign & braces", "Veneers",
+    "Emergency dental care", "Pediatric dentistry", "Gum disease treatment"
+  ],
+  "faqs": {
+    "new_patient": "New patients are always welcome! Please arrive 15 minutes early to complete paperwork. Bring a valid photo ID, your insurance card, and a list of any current medications. You can also download forms from our website to fill out in advance.",
+    "emergency": "We reserve same-day slots for dental emergencies. If you're experiencing severe pain, swelling, or a broken tooth, call us at (718) 555-0143 and we'll get you in as soon as possible.",
+    "payment": "We accept cash, all major credit cards, and offer in-house payment plans. We also work with CareCredit for financing. If you're uninsured, ask about our Dental Savings Plan which provides discounts on most services.",
+    "parking": "Street parking is available on Atlantic Avenue. We also validate parking at the Atlantic Terminal Mall garage — just bring your ticket to the front desk.",
+    "wait_times": "Scheduled appointments are typically seen within 10 minutes. We know your time is valuable and work hard to stay on schedule.",
+    "x_rays": "We use digital X-rays which emit up to 90% less radiation than traditional X-rays. Most patients need full X-rays once a year; bitewings are taken every 6–12 months depending on your dental health.",
+    "kids": "We love treating young patients! Our pediatric-friendly team is experienced with children of all ages. We recommend a child's first visit by age one or when their first tooth appears."
+  }
+}
